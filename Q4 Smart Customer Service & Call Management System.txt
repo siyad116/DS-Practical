@@ -1,0 +1,39 @@
+===== SMART CUSTOMER SERVICE SYSTEM =====
+
+1. Add Normal Customer Call
+2. Add Urgent Customer Request
+3. Process Normal Call
+4. Process Urgent Call
+5. Display Normal Calls
+6. Display Urgent Calls
+7. View Resolved Call History
+8. Start IVR System
+9. Exit
+
+Enter your choice: 1
+
+Enter Customer ID: 101
+Enter Customer Name: Rahul
+Enter Issue: Internet
+
+Normal call added successfully!
+
+Enter your choice: 2
+
+Enter Customer ID: 102
+Enter Customer Name: Aman
+Enter Issue: Payment
+
+Enter Priority (1-5): 5
+
+Urgent request added successfully!
+
+Enter your choice: 4
+
+Processing Urgent Customer: Aman
+Urgent request resolved successfully!
+
+
+
+NAME : SIYA DHANDE
+ROLL NO : 72
