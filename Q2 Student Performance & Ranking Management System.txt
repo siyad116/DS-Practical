@@ -1,0 +1,72 @@
+===== STUDENT PERFORMANCE & RANKING SYSTEM =====
+
+1. Add Student
+2. Update Student
+3. Delete Student
+4. Display Students
+5. Search Student by Roll Number
+6. Sort by Roll Number
+7. Sort by Name
+8. Generate Merit List
+9. Exit
+
+Enter your choice: 1
+
+Enter Roll Number: 101
+Enter Name: Anjali
+Enter Program: AIML
+Enter Total Marks: 450
+
+Student added successfully!
+
+Enter your choice: 1
+
+Enter Roll Number: 102
+Enter Name: Rahul
+Enter Program: CSE
+Enter Total Marks: 420
+
+Student added successfully!
+
+Enter your choice: 1
+
+Enter Roll Number: 103
+Enter Name: Priya
+Enter Program: AIML
+Enter Total Marks: 480
+
+Student added successfully!
+
+Enter your choice: 4
+
+Roll No.    Name       Program    Marks
+101         Anjali     AIML       450.00
+102         Rahul      CSE        420.00
+103         Priya      AIML       480.00
+
+Enter your choice: 5
+
+Enter Roll Number to search: 102
+
+Student Found!
+Roll Number: 102
+Name: Rahul
+Program: CSE
+Marks: 420.00
+
+Enter your choice: 8
+
+Merit List (Highest Marks First):
+
+Roll No.    Name       Program    Marks
+103         Priya      AIML       480.00
+101         Anjali     AIML       450.00
+102         Rahul      CSE        420.00
+
+Enter your choice: 9
+
+Exiting system...
+
+
+NAME : SIYA DHANDE
+ROLL NO : 72
